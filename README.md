@@ -2,6 +2,8 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+This is a comprehensive, full-stack workflow automation canvas that allows users to design, configure, and validate complex, node-based automation pipelines. Built using a highly modular React frontend powered by React Flow and a high-performance FastAPI backend.
+
 ## Available Scripts
 
 In the project directory, you can run:
